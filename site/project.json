@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/18CSC201J-DSA",
+  "branch": "main",
+  "title": "Data Structures and Algorithms (18CSC201J)",
+  "description": "Searching and sorting programs in C++ (binary, bubble, heap, insertion, merge, quick, radix) with test outputs.",
+  "accent": "#364fc7",
+  "app": null
+}

@@ -15,3 +15,11 @@
 venv
 node_modules
 .sass-cache
+
+node_modules/
+dist/
+_site/
+__pycache__/
+.idea/
+xcuserdata/
+.env
